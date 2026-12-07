@@ -1,0 +1,12 @@
+node_modules/
+out/
+public/
+__pycache__/
+*.mp4
+*.mkv
+*.mov
+*.wav
+models/
+whisper-env/
+remotion/src/episode.json
+remotion/src/shorts.json
